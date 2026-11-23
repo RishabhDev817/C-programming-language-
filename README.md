@@ -3,7 +3,7 @@
 [![Language: C](https://img.shields.io/badge/Language-C99%20%2F%20C11-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)
 [![Compiler: GCC / Clang](https://img.shields.io/badge/Compiler-GCC%20%2F%20Clang-brightgreen?style=for-the-badge&logo=gnu)](https://gcc.gnu.org/)
-[![Total Programs](https://img.shields.io/badge/Total%20Programs-75%2B-blueviolet?style=for-the-badge)]()
+[![Total Programs](https://img.shields.io/badge/Total%20Programs-83-blueviolet?style=for-the-badge)]()
 [![Platform: Cross-Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)]()
 
 Welcome to the **C & Data Structures Programming Repository**! This repository is a comprehensive, well-structured collection of C and C++ programs covering foundational programming principles, core data structures, classic algorithms, pointers, memory manipulation, file I/O, structures, and operating system scheduling algorithms.
@@ -38,9 +38,14 @@ C_Programs/
 ├── DSA/                      # Dedicated Data Structures & Algorithms module
 │   ├── binary.c              # Binary Search implementation
 │   ├── bubble.c              # Bubble Sort algorithm
+│   ├── diamond_pattern.c     # Star Diamond Pattern (Full & Inverted Pyramid)
+│   ├── floyd_triangle.c      # Floyd's Triangle sequential number pattern
+│   ├── hollow_diamond.c      # Hollow Star Diamond boundary pattern
 │   ├── insertion.c           # Insertion Sort algorithm
 │   ├── linear.c              # Linear Search implementation
 │   ├── list.c                # Singly Linked List (Full CRUD operations)
+│   ├── palindromic_pyramid.c # Palindromic Number Pyramid pattern
+│   ├── pascal_triangle.c     # Pascal's Triangle (Combinatorics & DP)
 │   ├── Q.C                   # Linear Queue (Array implementation)
 │   ├── selection.c           # Selection Sort algorithm
 │   └── stack.c               # Stack (Push, Pop, Peek, Display)
@@ -56,7 +61,7 @@ C_Programs/
 ├── pointer.c, po.c, poo.c    # Pointer arithmetic & pointer-to-pointer
 ├── STR.c, strcat.c, ...      # Standard string manipulations
 ├── f.c, fib.c, gcd.c, ...    # Recursive functions (Factorial, Fibonacci, GCD)
-└── ... (75+ programs in total)
+└── ... (83 programs in total)
 ```
 
 ---
@@ -66,6 +71,8 @@ C_Programs/
 ### 1. Data Structures & Algorithms (DSA)
 
 Located in the [`DSA/`](DSA/) directory:
+
+#### Data Structures & Search/Sort Algorithms
 
 | Program | Filename | Description | Core Operations / Concepts |
 | :--- | :--- | :--- | :--- |
@@ -77,6 +84,16 @@ Located in the [`DSA/`](DSA/) directory:
 | **Bubble Sort** | [`DSA/bubble.c`](DSA/bubble.c) | Classic sorting by swapping adjacent items | Nested loops, Adjacent comparison, In-place sorting |
 | **Insertion Sort** | [`DSA/insertion.c`](DSA/insertion.c) | Insertion sort algorithm | Card-sorting model, Shift elements right, In-place insertion |
 | **Selection Sort** | [`DSA/selection.c`](DSA/selection.c) | Sorting by selecting minimum element repeatedly | Minimum index search, Single swap per outer pass |
+
+#### Pattern Printing Programs (DSA Foundations)
+
+| Program | Filename | Description | Core Operations / Concepts |
+| :--- | :--- | :--- | :--- |
+| **Star Diamond Pattern** | [`DSA/diamond_pattern.c`](DSA/diamond_pattern.c) | Symmetrical full star pyramid & inverted pyramid | Nested loops, dynamic leading spaces, 2D pyramid symmetry |
+| **Floyd's Triangle** | [`DSA/floyd_triangle.c`](DSA/floyd_triangle.c) | Sequential natural number right-angled triangle | Running counter iteration, triangular matrix indexing |
+| **Pascal's Triangle** | [`DSA/pascal_triangle.c`](DSA/pascal_triangle.c) | Binomial coefficients triangle $C(n, k)$ in $O(n^2)$ time & $O(1)$ space | Combinatorics, recurrence relations, formatted binomial layout |
+| **Hollow Star Diamond** | [`DSA/hollow_diamond.c`](DSA/hollow_diamond.c) | Hollow star diamond outline with empty interior | 2D coordinate boundary checks, nested conditionals |
+| **Palindromic Number Pyramid** | [`DSA/palindromic_pyramid.c`](DSA/palindromic_pyramid.c) | Symmetrical ascending & descending numeric pyramid | Palindromic number sequences, dual-phase inner loops |
 
 ---
 
@@ -275,6 +292,13 @@ gcc Q.C -o queue
 # Compile Binary Search
 gcc binary.c -o binary
 ./binary
+
+# Compile Pattern Programs (e.g. Pascal's Triangle or Star Diamond)
+gcc pascal_triangle.c -o pascal
+./pascal
+
+gcc diamond_pattern.c -o diamond
+./diamond
 ```
 
 #### 4. C++ Programs
@@ -311,6 +335,7 @@ mindmap
     Algorithms
       Linear & Binary Search
       Bubble, Insertion & Selection Sort
+      Pattern Printing (Diamond, Floyd's, Pascal's, Palindromic, Hollow)
       SJF CPU Scheduling
       Page Replacement FIFO
     Advanced C
