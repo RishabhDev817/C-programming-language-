@@ -6,12 +6,32 @@
 [![Total Programs](https://img.shields.io/badge/Total%20Programs-83-blueviolet?style=for-the-badge)]()
 [![Platform: Cross-Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)]()
 
-Welcome to the **C & Data Structures Programming Repository**! This repository is a comprehensive, well-structured collection of C and C++ programs covering foundational programming principles, core data structures, classic algorithms, pointers, memory manipulation, file I/O, structures, and operating system scheduling algorithms.
+Welcome to the **C & Data Structures Programming Repository**! This repository is a comprehensive, well-structured collection of **83 C and C++ programs** covering foundational programming principles, core data structures, classic algorithms, pattern printing, pointers, memory manipulation, file I/O, structures, and operating system scheduling algorithms.
+
+> [!TIP]
+> **New here?** Jump straight to the [Quick Start](#-quick-start) or explore the [DSA Module](#-1-data-structures--algorithms-dsa) for sorting, searching, linked lists, stacks, queues, and pattern programs.
+
+---
+
+## ⚡ Quick Start
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/RishabhDev817/C-programming-language-.git
+cd C-programming-language-
+
+# 2. Compile and run any C program with warnings enabled
+gcc -Wall -Wextra avg.c -o avg && ./avg
+
+# 3. Run a DSA program (e.g., Pascal's Triangle)
+gcc -Wall -Wextra DSA/pascal_triangle.c -o pascal && ./pascal
+```
 
 ---
 
 ## 📑 Table of Contents
 
+- [⚡ Quick Start](#-quick-start)
 - [📁 Repository Structure](#-repository-structure)
 - [📚 Program Catalog & Detailed Index](#-program-catalog--detailed-index)
   - [1. Data Structures & Algorithms (DSA)](#1-data-structures--algorithms-dsa)
@@ -74,26 +94,51 @@ Located in the [`DSA/`](DSA/) directory:
 
 #### Data Structures & Search/Sort Algorithms
 
-| Program | Filename | Description | Core Operations / Concepts |
-| :--- | :--- | :--- | :--- |
-| **Singly Linked List** | [`DSA/list.c`](DSA/list.c) | Complete menu-driven Singly Linked List | Node creation, Insertion (Beginning, End, Specific Position), Deletion (First, Last, Value), Traversal, Searching, Dynamic Memory Allocation (`malloc`, `free`) |
-| **Stack (Array)** | [`DSA/stack.c`](DSA/stack.c) | LIFO Stack implementation using static array | `Push()`, `Pop()`, `Display()`, Overflow & Underflow handling |
-| **Linear Queue** | [`DSA/Q.C`](DSA/Q.C) | FIFO Linear Queue implementation using static array | `Enqueue()`, `Dequeue()`, `Display()`, Front & Rear pointer management |
-| **Binary Search** | [`DSA/binary.c`](DSA/binary.c) | Search element in $O(\log n)$ on sorted array | Divide and conquer, Midpoint calculation, Range adjustment |
-| **Linear Search** | [`DSA/linear.c`](DSA/linear.c) | Sequential search for target key | Sequential scan, Element matching, Index reporting |
-| **Bubble Sort** | [`DSA/bubble.c`](DSA/bubble.c) | Classic sorting by swapping adjacent items | Nested loops, Adjacent comparison, In-place sorting |
-| **Insertion Sort** | [`DSA/insertion.c`](DSA/insertion.c) | Insertion sort algorithm | Card-sorting model, Shift elements right, In-place insertion |
-| **Selection Sort** | [`DSA/selection.c`](DSA/selection.c) | Sorting by selecting minimum element repeatedly | Minimum index search, Single swap per outer pass |
+| Program | Filename | Description | Core Operations / Concepts | Time / Space Complexity |
+| :--- | :--- | :--- | :--- | :--- |
+| **Singly Linked List** | [`DSA/list.c`](DSA/list.c) | Complete menu-driven Singly Linked List | Node creation, Insertion (Beginning, End, Specific Position), Deletion (First, Last, Value), Traversal, Searching, Dynamic Memory (`malloc`, `free`) | Insert/Delete Head: $O(1)$, Search/End: $O(n)$ \| Space: $O(n)$ |
+| **Stack (Array)** | [`DSA/stack.c`](DSA/stack.c) | LIFO Stack implementation using static array | `Push()`, `Pop()`, `Display()`, Overflow & Underflow handling | Push/Pop: $O(1)$, Display: $O(n)$ \| Space: $O(n)$ |
+| **Linear Queue** | [`DSA/Q.C`](DSA/Q.C) | FIFO Linear Queue implementation using static array | `Enqueue()`, `Dequeue()`, `Display()`, Front & Rear pointer management | Enqueue/Dequeue: $O(1)$, Display: $O(n)$ \| Space: $O(n)$ |
+| **Binary Search** | [`DSA/binary.c`](DSA/binary.c) | Search element in sorted array | Divide and conquer, Midpoint calculation, Range adjustment | Time: $O(\log n)$ \| Space: $O(1)$ |
+| **Linear Search** | [`DSA/linear.c`](DSA/linear.c) | Sequential search for target key | Sequential scan, Element matching, Index reporting | Time: $O(n)$ \| Space: $O(1)$ |
+| **Bubble Sort** | [`DSA/bubble.c`](DSA/bubble.c) | Classic sorting by swapping adjacent items | Nested loops, Adjacent comparison, In-place sorting | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Insertion Sort** | [`DSA/insertion.c`](DSA/insertion.c) | Insertion sort algorithm | Card-sorting model, Shift elements right, In-place insertion | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Selection Sort** | [`DSA/selection.c`](DSA/selection.c) | Sorting by selecting minimum element repeatedly | Minimum index search, Single swap per outer pass | Time: $O(n^2)$ \| Space: $O(1)$ |
 
 #### Pattern Printing Programs (DSA Foundations)
 
-| Program | Filename | Description | Core Operations / Concepts |
-| :--- | :--- | :--- | :--- |
-| **Star Diamond Pattern** | [`DSA/diamond_pattern.c`](DSA/diamond_pattern.c) | Symmetrical full star pyramid & inverted pyramid | Nested loops, dynamic leading spaces, 2D pyramid symmetry |
-| **Floyd's Triangle** | [`DSA/floyd_triangle.c`](DSA/floyd_triangle.c) | Sequential natural number right-angled triangle | Running counter iteration, triangular matrix indexing |
-| **Pascal's Triangle** | [`DSA/pascal_triangle.c`](DSA/pascal_triangle.c) | Binomial coefficients triangle $C(n, k)$ in $O(n^2)$ time & $O(1)$ space | Combinatorics, recurrence relations, formatted binomial layout |
-| **Hollow Star Diamond** | [`DSA/hollow_diamond.c`](DSA/hollow_diamond.c) | Hollow star diamond outline with empty interior | 2D coordinate boundary checks, nested conditionals |
-| **Palindromic Number Pyramid** | [`DSA/palindromic_pyramid.c`](DSA/palindromic_pyramid.c) | Symmetrical ascending & descending numeric pyramid | Palindromic number sequences, dual-phase inner loops |
+| Program | Filename | Description | Core Operations / Concepts | Time / Space Complexity |
+| :--- | :--- | :--- | :--- | :--- |
+| **Star Diamond Pattern** | [`DSA/diamond_pattern.c`](DSA/diamond_pattern.c) | Symmetrical full star pyramid & inverted pyramid | Nested loops, dynamic leading spaces, 2D pyramid symmetry | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Floyd's Triangle** | [`DSA/floyd_triangle.c`](DSA/floyd_triangle.c) | Sequential natural number right-angled triangle | Running counter iteration, triangular matrix indexing | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Pascal's Triangle** | [`DSA/pascal_triangle.c`](DSA/pascal_triangle.c) | Binomial coefficients triangle $C(n, k)$ | Combinatorics, recurrence relations, formatted binomial layout | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Hollow Star Diamond** | [`DSA/hollow_diamond.c`](DSA/hollow_diamond.c) | Hollow star diamond outline with empty interior | 2D coordinate boundary checks, nested conditionals | Time: $O(n^2)$ \| Space: $O(1)$ |
+| **Palindromic Number Pyramid** | [`DSA/palindromic_pyramid.c`](DSA/palindromic_pyramid.c) | Symmetrical ascending & descending numeric pyramid | Palindromic number sequences, dual-phase inner loops | Time: $O(n^2)$ \| Space: $O(1)$ |
+
+<details>
+<summary><b>👀 Click to preview sample outputs for all 5 Pattern Programs (n = 5)</b></summary>
+
+```text
+1. Star Diamond (n = 5)       2. Hollow Diamond (n = 5)     3. Floyd's Triangle (n = 5)
+        *                             *                        1
+       ***                           * *                       2   3
+      *****                         *   *                      4   5   6
+     *******                       *     *                     7   8   9  10
+    *********                     *       *                   11  12  13  14  15
+     *******                       *     *
+      *****                         *   *
+       ***                           * *
+        *                             *
+
+4. Pascal's Triangle (n = 5)        5. Palindromic Number Pyramid (n = 5)
+           1                                        1
+         1   1                                    1 2 1
+       1   2   1                                1 2 3 2 1
+     1   3   3   1                            1 2 3 4 3 2 1
+   1   4   6   4   1                        1 2 3 4 5 4 3 2 1
+```
+
+</details>
 
 ---
 
@@ -256,6 +301,9 @@ xcode-select --install
 
 ### Compiling & Running Individual Programs
 
+> [!NOTE]
+> Adding `-Wall -Wextra -std=c11` is recommended when compiling to catch potential warnings and ensure C11 compliance.
+
 #### 1. Standard C Programs
 ```bash
 # Compile
@@ -355,3 +403,5 @@ mindmap
 
 ---
 *⭐ If you find this repository helpful for learning C and Data Structures, feel free to give it a star!*
+
+[⬆️ Back to Top](#-c--data-structures-programming-repository)
