@@ -3,10 +3,10 @@
 [![Language: C](https://img.shields.io/badge/Language-C99%20%2F%20C11-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![Language: C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://en.wikipedia.org/wiki/C%2B%2B)
 [![Compiler: GCC / Clang](https://img.shields.io/badge/Compiler-GCC%20%2F%20Clang-brightgreen?style=for-the-badge&logo=gnu)](https://gcc.gnu.org/)
-[![Total Programs](https://img.shields.io/badge/Total%20Programs-83-blueviolet?style=for-the-badge)]()
+[![Total Programs](https://img.shields.io/badge/Total%20Programs-86-blueviolet?style=for-the-badge)]()
 [![Platform: Cross-Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge)]()
 
-Welcome to the **C & Data Structures Programming Repository**! This repository is a comprehensive, well-structured collection of **83 C and C++ programs** covering foundational programming principles, core data structures, classic algorithms, pattern printing, pointers, memory manipulation, file I/O, structures, and operating system scheduling algorithms.
+Welcome to the **C & Data Structures Programming Repository**! This repository is a comprehensive, well-structured collection of **86 C and C++ programs** covering foundational programming principles, core data structures, classic algorithms, pattern printing, pointers, memory manipulation, file I/O, structures, and operating system scheduling algorithms.
 
 > [!TIP]
 > **New here?** Jump straight to the [Quick Start](#-quick-start) or explore the [DSA Module](#-1-data-structures--algorithms-dsa) for sorting, searching, linked lists, stacks, queues, and pattern programs.
@@ -81,7 +81,7 @@ C_Programs/
 ├── pointer.c, po.c, poo.c    # Pointer arithmetic & pointer-to-pointer
 ├── STR.c, strcat.c, ...      # Standard string manipulations
 ├── f.c, fib.c, gcd.c, ...    # Recursive functions (Factorial, Fibonacci, GCD)
-└── ... (83 programs in total)
+└── ... (86 programs in total)
 ```
 
 ---
@@ -256,6 +256,9 @@ Located in the [`DSA/`](DSA/) directory:
 
 | Program | Filename | Description | Core Concepts |
 | :--- | :--- | :--- | :--- |
+| **Leap Year Checker** | [`leap_year.c`](leap_year.c) | Checks whether a year is a leap year using Gregorian rules | Compound boolean conditions (`&&`, `\|\|`), modulo `%`, input validation |
+| **Character Type Classifier** | [`char_classifier.c`](char_classifier.c) | Classifies uppercase/lowercase vowels, consonants, digits, and symbols | Nested `if-else`, `switch-case`, ASCII range checks |
+| **Electricity Bill Calculator** | [`electricity_bill.c`](electricity_bill.c) | Computes progressive slab-based electricity charges and surcharge | Multi-branch `if-else-if` ladder, progressive slab logic |
 | **Calculator with Switch** | [`switch.c`](switch.c) | Menu-driven arithmetic calculator (`+`, `-`, `*`, `/`) | `switch-case`, `break`, `default`, character input |
 | **Voting Eligibility** | [`vote.c`](vote.c) | Determines if a person can vote based on age ($\ge 18$) | `if-else` decision making |
 | **Triangle Classification** | [`triangle.c`](triangle.c) | Classifies triangle as Equilateral, Isosceles, or Scalene | Logical AND (`&&`), logical OR (`\|\|`), 3-side comparisons |
