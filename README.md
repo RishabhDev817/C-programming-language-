@@ -81,12 +81,31 @@ C_Programs/
 ├── pointer.c, po.c, poo.c    # Pointer arithmetic & pointer-to-pointer
 ├── STR.c, strcat.c, ...      # Standard string manipulations
 ├── f.c, fib.c, gcd.c, ...    # Recursive functions (Factorial, Fibonacci, GCD)
+├── leap_year.c               # Leap Year Checker (Gregorian compound conditionals)
+├── char_classifier.c         # Character Type & Vowel/Consonant Classifier
+├── electricity_bill.c        # Progressive Slab Electricity Bill Calculator
 └── ... (86 programs in total)
 ```
 
 ---
 
 ## 📚 Program Catalog & Detailed Index
+
+### 📊 Category Overview (86 Programs)
+
+| # | Category | Count | Highlights |
+| :-: | :--- | :-: | :--- |
+| 1 | [Data Structures & Algorithms (DSA)](#1-data-structures--algorithms-dsa) | 13 | Linked List, Stack, Queue, Binary/Linear Search, Sorting, 5 Pattern Programs |
+| 2 | [Operating System & Scheduling](#2-operating-system--scheduling-algorithms) | 2 | SJF CPU Scheduling, FIFO Page Replacement |
+| 3 | [Structures & Records Management](#3-structures--records-management) | 8 | Array of Structs, Struct Pointers, Grading Sheet |
+| 4 | [File Handling & System I/O](#4-file-handling--system-io) | 3 | Text Analyzer, Random Access (`fseek`/`ftell`), Report Export |
+| 5 | [Pointers & Memory Management](#5-pointers--memory-management) | 5 | Double Pointers, Pointer Arithmetic, Call by Reference |
+| 6 | [Strings & Text Processing](#6-strings--text-processing) | 7 | Standard `<string.h>` Suite, Manual String Operations |
+| 7 | [Arrays & Matrix Operations](#7-arrays--matrix-operations) | 9 | 2D Matrices, Min/Max, Element Deletion |
+| 8 | [Functions & Recursion](#8-functions--recursion) | 11 | Recursive Factorial, Fibonacci, GCD, Pass by Value |
+| 9 | [Mathematics & Number Theory](#9-mathematics--number-theory) | 9 | Armstrong, Palindrome, Prime, Natural Sum |
+| 10 | [Conditionals, Control Flow & Utilities](#10-conditionals-control-flow--practical-utilities) | 15 | Leap Year, Char Classifier, Electricity Bill, Switch Calculator |
+| 11 | [Basics, Operators & Fundamentals](#11-basics-operators--fundamentals) | 4 | Hello World, Operators Showcase, CLI Arguments |
 
 ### 1. Data Structures & Algorithms (DSA)
 
@@ -377,6 +396,7 @@ mindmap
       Data Types & Variables
       Arithmetic & Bitwise Operators
       Control Flow & Switch Case
+      Conditionals (Leap Year, Classifier, Slab Billing)
       Functions & Call by Value
     Data Structures
       Singly Linked List
